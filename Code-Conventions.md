@@ -1,1 +1,3 @@
-* UnderScores for private variables (example private list _keyList)
+* UnderScores for private variables
+* Examples:
+Private int _health;
